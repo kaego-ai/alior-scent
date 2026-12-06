@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALIOR SCENT — Eau de Parfum | Katalog Resmi</title>
+  <style>
+    :root {
+      --bg-primary: #09090b;
+      --bg-secondary: #121216;
+      --bg-card: #16161b;
+      --border-gold: rgba(212, 175, 55, 0.28);
+      --border-gold-strong: rgba(212, 175, 55, 0.65);
+      --gold-light: #f3e5ab;
+      --gold-main: #d4af37;
+      --gold-dark: #aa8218;
+      --text-main: #f5f5f7;
+      --text-muted: #a1a1aa;
+      --font-serif: Georgia, 'Times New Roman', serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Header / Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(9, 9, 11, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-logo img {
+      height: 48px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    .nav-desktop {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+    }
+
+    .nav-desktop a.nav-link {
+      font-size: 0.92rem;
+      letter-spacing: 0.5px;
+      color: var(--text-main);
+      transition: color 0.25s ease;
+    }
+
+    .nav-desktop a.nav-link:hover {
+      color: var(--gold-main);
+    }
+
+    .nav-wa-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.45rem 0.9rem;
+      border: 1px solid var(--border-gold-strong);
+      border-radius: 999px;
+      font-size: 0.85rem;
+      color: var(--gold-light);
+      background: rgba(212, 175, 55, 0.08);
+      transition: all 0.25s ease;
+    }
+
+    .nav-wa-badge:hover {
+      background: var(--gold-main);
+      color: #09090b;
+      font-weight: 600;
+    }
+
+    .cart-btn-nav {
+      position: relative;
+      background: transparent;
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      padding: 0.45rem 0.85rem;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.85rem;
+      transition: all 0.25s ease;
+    }
+
+    .cart-btn-nav:hover {
+      border-color: var(--gold-main);
+      background: rgba(212, 175, 55, 0.12);
+    }
+
+    .cart-count {
+      background: var(--gold-main);
+      color: #09090b;
+      font-weight: 700;
+      font-size: 0.72rem;
+      padding: 0.1rem 0.42rem;
+      border-radius: 999px;
+    }
+
+    .mobile-controls {
+      display: none;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .hamburger-btn {
+      background: transparent;
+      border: 1px solid var(--border-gold);
+      color: var(--gold-main);
+      font-size: 1.45rem;
+      line-height: 1;
+      padding: 0.35rem 0.65rem;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      background: #101014;
+      border-top: 1px solid var(--border-gold);
+      padding: 1rem 1.25rem 1.4rem;
+      gap: 0.9rem;
+    }
+
+    .mobile-menu.open {
+      display: flex;
+    }
+
+    .mobile-menu a.m-link {
+      padding: 0.45rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+
+    /* Hero Section */
+    .hero {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 3.5rem 1.25rem 4rem;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--gold-main);
+      border: 1px solid var(--border-gold);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 4vw, 3.3rem);
+      line-height: 1.18;
+      font-weight: 400;
+      margin-bottom: 1.1rem;
+      background: linear-gradient(135deg, #fff8dc 0%, #d4af37 55%, #b5891b 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      margin-bottom: 1.85rem;
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    .btn-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background: linear-gradient(135deg, #e5c158 0%, #c59b27 100%);
+      color: #09090b;
+      font-weight: 700;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.28);
+    }
+
+    .btn-outline-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background: transparent;
+      color: var(--gold-light);
+      border: 1px solid var(--border-gold-strong);
+      font-weight: 600;
+      padding: 0.8rem 1.4rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .btn-outline-gold:hover {
+      background: rgba(212, 175, 55, 0.12);
+    }
+
+    .hero-visual {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Section General */
+    section {
+      padding: 4rem 1.25rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-subtitle {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--gold-main);
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3vw, 2.4rem);
+      font-weight: 400;
+      color: var(--gold-light);
+      margin-bottom: 0.65rem;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      max-width: 620px;
+      margin: 0 auto;
+      font-size: 0.95rem;
+    }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .filter-btn {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      color: var(--text-muted);
+      padding: 0.45rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--gold-main);
+      color: #09090b;
+      font-weight: 700;
+      border-color: var(--gold-main);
+    }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.75rem;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-gold-strong);
+    }
+
+    .product-img-wrap {
+      background: radial-gradient(circle at center, #23232b 0%, #111115 100%);
+      padding: 1.35rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 300px;
+      position: relative;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.14);
+    }
+
+    .product-img-wrap img {
+      max-height: 100%;
+      max-width: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .gender-tag {
+      position: absolute;
+      top: 0.85rem;
+      right: 0.85rem;
+      background: rgba(9, 9, 11, 0.85);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      font-size: 0.72rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .product-body {
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .product-title {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      color: var(--gold-light);
+      margin-bottom: 0.2rem;
+    }
+
+    .product-meta {
+      font-size: 0.78rem;
+      color: var(--gold-main);
+      margin-bottom: 0.7rem;
+      font-weight: 500;
+    }
+
+    .product-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1.15rem;
+      flex-grow: 1;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+    }
+
+    .price-now {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--gold-main);
+    }
+
+    .price-old {
+      font-size: 0.88rem;
+      color: #71717a;
+      text-decoration: line-through;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.55rem;
+    }
+
+    .btn-order-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      background: linear-gradient(135deg, #e5c158 0%, #c59b27 100%);
+      color: #09090b;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 0.68rem 0.9rem;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+
+    .btn-order-wa:hover {
+      opacity: 0.92;
+    }
+
+    .btn-add-cart {
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid var(--border-gold-strong);
+      color: var(--gold-light);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.68rem 0.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .btn-add-cart:hover {
+      background: rgba(212, 175, 55, 0.22);
+    }
+
+    /* Kemasan & Discovery Set */
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 2rem;
+    }
+
+    .showcase-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .showcase-img {
+      background: #101014;
+      height: 360px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.14);
+    }
+
+    .showcase-img img.cover-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .showcase-img img.contain-img {
+      max-height: 92%;
+      max-width: 92%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .showcase-body {
+      padding: 1.6rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .showcase-body h3 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      color: var(--gold-light);
+      margin-bottom: 0.5rem;
+    }
+
+    .showcase-body p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.25rem;
+      flex-grow: 1;
+    }
+
+    /* Tentang Kami */
+    .about-box {
+      background: linear-gradient(145deg, #15151a 0%, #0e0e11 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: 18px;
+      padding: 2.75rem 2rem;
+      text-align: center;
+    }
+
+    .about-box p {
+      max-width: 780px;
+      margin: 0 auto 1.1rem;
+      color: #d4d4d8;
+      font-size: 0.98rem;
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-top: 2rem;
+      text-align: left;
+    }
+
+    .pillar-item {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      padding: 1.25rem;
+      border-radius: 12px;
+    }
+
+    .pillar-item h4 {
+      color: var(--gold-main);
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .pillar-item p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-gold);
+      background: #060608;
+      padding: 3rem 1.25rem 2rem;
+      margin-top: 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1.25rem;
+    }
+
+    .footer-logo img {
+      height: 54px;
+      width: auto;
+    }
+
+    .footer-service {
+      font-size: 0.98rem;
+      color: var(--gold-light);
+    }
+
+    .footer-socials {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.85rem;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-gold-strong);
+      background: rgba(212, 175, 55, 0.07);
+      color: var(--gold-light);
+      font-size: 0.88rem;
+      transition: all 0.25s ease;
+    }
+
+    .social-btn:hover {
+      background: var(--gold-main);
+      color: #09090b;
+      font-weight: 600;
+    }
+
+    .social-btn svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    .copyright {
+      font-size: 0.8rem;
+      color: #71717a;
+      margin-top: 0.75rem;
+    }
+
+    /* Cart Drawer Modal */
+    .drawer-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      z-index: 2000;
+      justify-content: flex-end;
+    }
+
+    .drawer-backdrop.open {
+      display: flex;
+    }
+
+    .cart-drawer {
+      width: 100%;
+      max-width: 400px;
+      background: #121216;
+      border-left: 1px solid var(--border-gold);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding: 1.25rem;
+    }
+
+    .drawer-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 0.9rem;
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .drawer-head h3 {
+      font-family: var(--font-serif);
+      color: var(--gold-light);
+      font-size: 1.25rem;
+    }
+
+    .close-drawer {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    .cart-items {
+      flex-grow: 1;
+      overflow-y: auto;
+      padding: 1rem 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #19191f;
+      padding: 0.75rem;
+      border-radius: 10px;
+      border: 1px solid rgba(212, 175, 55, 0.18);
+    }
+
+    .cart-item-info h4 {
+      font-size: 0.92rem;
+      color: var(--gold-light);
+    }
+
+    .cart-item-info span {
+      font-size: 0.82rem;
+      color: var(--gold-main);
+    }
+
+    .qty-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .qty-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      border: 1px solid var(--border-gold);
+      background: #101014;
+      color: var(--gold-light);
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .drawer-foot {
+      border-top: 1px solid var(--border-gold);
+      padding-top: 1rem;
+    }
+
+    .total-line {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 0.9rem;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-top: 2.25rem;
+      }
+      .hero p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hero-actions {
+        justify-content: center;
+      }
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .pillars {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-desktop {
+        display: none;
+      }
+      .mobile-controls {
+        display: flex;
+      }
+      .showcase-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+      .brand-logo img {
+        height: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Navigasi -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand-logo" aria-label="ALIOR SCENT Beranda">
+        <img src="images/logo.png" alt="Logo ALIOR SCENT Eau de Parfum" />
+      </a>
+
+      <!-- Menu PC -->
+      <nav class="nav-desktop" aria-label="Navigasi Utama">
+        <a href="#koleksi" class="nav-link">Koleksi Parfum</a>
+        <a href="#kemasan-discovery" class="nav-link">Kemasan &amp; Discovery Set</a>
+        <a href="#tentang-kami" class="nav-link">Tentang Kami</a>
+        <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20bertanya%20mengenai%20katalog%20parfum." target="_blank" rel="noopener" class="nav-wa-badge">
+          <span>WA: 0899-8825-788</span>
+        </a>
+        <button type="button" class="cart-btn-nav" onclick="toggleCart(true)" aria-label="Buka Keranjang">
+          <span>Keranjang</span>
+          <span class="cart-count" id="cartCountDesktop">0</span>
+        </button>
+      </nav>
+
+      <!-- Kontrol HP -->
+      <div class="mobile-controls">
+        <button type="button" class="cart-btn-nav" onclick="toggleCart(true)" aria-label="Buka Keranjang">
+          <span>Keranjang</span>
+          <span class="cart-count" id="cartCountMobile">0</span>
+        </button>
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Buka Menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+
+    <!-- Dropdown Menu HP -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#koleksi" class="m-link" onclick="closeMobileMenu()">Koleksi Parfum</a>
+      <a href="#kemasan-discovery" class="m-link" onclick="closeMobileMenu()">Kemasan &amp; Discovery Set</a>
+      <a href="#tentang-kami" class="m-link" onclick="closeMobileMenu()">Tentang Kami</a>
+      <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20bertanya%20mengenai%20katalog%20parfum." target="_blank" rel="noopener" class="nav-wa-badge" style="justify-content:center; margin-top:0.35rem;">
+        WA: 0899-8825-788
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div>
+      <span class="hero-eyebrow">Eau de Parfum &bull; 30 ml</span>
+      <h1>Keanggunan Aroma dalam Setiap Semprotan</h1>
+      <p>Temukan enam karakter wewangian eksklusif ALIOR SCENT yang diracik secara presisi untuk menghadirkan kesan mewah, tahan lama, dan berkelas di setiap momen.</p>
+      <div class="hero-actions">
+        <a href="#koleksi" class="btn-gold">Jelajahi Koleksi</a>
+        <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20konsultasi%20dan%20memesan%20parfum." target="_blank" rel="noopener" class="btn-outline-gold">Pesan via WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="images/hero-koleksi.png" alt="Koleksi Lengkap ALIOR SCENT Eau de Parfum" />
+    </div>
+  </div>
+
+  <!-- Koleksi 6 Varian Parfum -->
+  <section id="koleksi">
+    <div class="section-header">
+      <span class="section-subtitle">Katalog Resmi</span>
+      <h2 class="section-title">Koleksi 6 Varian Parfum (30 ml)</h2>
+      <p class="section-desc">Pilih karakter aroma yang paling mencerminkan kepribadian Anda dan pesan langsung melalui WhatsApp resmi kami.</p>
+    </div>
+
+    <div class="filter-bar" role="tablist" aria-label="Filter Kategori Parfum">
+      <button type="button" class="filter-btn active" onclick="filterProducts('all', this)">Semua Varian</button>
+      <button type="button" class="filter-btn" onclick="filterProducts('Pria', this)">Pria</button>
+      <button type="button" class="filter-btn" onclick="filterProducts('Wanita', this)">Wanita</button>
+      <button type="button" class="filter-btn" onclick="filterProducts('Unisex', this)">Unisex</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <!-- 1. Noir Bergamot -->
+      <article class="product-card" data-category="Pria">
+        <div class="product-img-wrap">
+          <span class="gender-tag">Pria</span>
+          <img src="images/noir-bergamot.png" alt="ALIOR SCENT Noir Bergamot 30 ml Botol Kotak Kristal" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-title">Noir Bergamot</h3>
+          <div class="product-meta">Segar Aromatik, Woody, Maskulin Kuat (Pria)</div>
+          <p class="product-desc">Kesegaran bergamot Calabria berpadu harmonis dengan sentuhan rempah aromatik bersih serta dasar aroma kayu dan ambroxan yang tegas.</p>
+          <div class="price-row">
+            <span class="price-now">Rp 65.000</span>
+            <span class="price-old">Rp 85.000</span>
+          </div>
+          <div class="card-actions">
+            <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20memesan%20Noir%20Bergamot%20(30%20ml)%20-%20Rp%2065.000." target="_blank" rel="noopener" class="btn-order-wa">Pesan Sekarang</a>
+            <button type="button" class="btn-add-cart" onclick="addToCart('Noir Bergamot (30 ml)', 65000)">+ Keranjang</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. Azura Breeze -->
+      <article class="product-card" data-category="Pria">
+        <div class="product-img-wrap">
+          <span class="gender-tag">Pria</span>
+          <img src="images/azura-breeze.png" alt="ALIOR SCENT Azura Breeze 30 ml Botol Silinder Biru" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-title">Azura Breeze</h3>
+          <div class="product-meta">Segar Akuatik, Sitrus Bersih, Energik (Pria)</div>
+          <p class="product-desc">Kombinasi segar akuatik dari jeruk mandarin, bergamot, dan sitrus bersih yang menyegarkan untuk aktivitas pria modern.</p>
+          <div class="price-row">
+            <span class="price-now">Rp 55.000</span>
+            <span class="price-old">Rp 75.000</span>
+          </div>
+          <div class="card-actions">
+            <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20memesan%20Azura%20Breeze%20(30%20ml)%20-%20Rp%2055.000." target="_blank" rel="noopener" class="btn-order-wa">Pesan Sekarang</a>
+            <button type="button" class="btn-add-cart" onclick="addToCart('Azura Breeze (30 ml)', 55000)">+ Keranjang</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. Cobalt Wave -->
+      <article class="product-card" data-category="Pria">
+        <div class="product-img-wrap">
+          <span class="gender-tag">Pria</span>
+          <img src="images/cobalt-wave.png" alt="ALIOR SCENT Cobalt Wave 30 ml Botol Silinder Biru" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-title">Cobalt Wave</h3>
+          <div class="product-meta">Segar Laut, Manis Lembut, Kasual (Pria)</div>
+          <p class="product-desc">Perpaduan angin laut, buah leci, daun teratai, kayu cendana, dan tonka bean yang manis lembut.</p>
+          <div class="price-row">
+            <span class="price-now">Rp 55.000</span>
+            <span class="price-old">Rp 75.000</span>
+          </div>
+          <div class="card-actions">
+            <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20memesan%20Cobalt%20Wave%20(30%20ml)%20-%20Rp%2055.000." target="_blank" rel="noopener" class="btn-order-wa">Pesan Sekarang</a>
+            <button type="button" class="btn-add-cart" onclick="addToCart('Cobalt Wave (30 ml)', 55000)">+ Keranjang</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. Velvet Berry -->
+      <article class="product-card" data-category="Wanita">
+        <div class="product-img-wrap">
+          <span class="gender-tag">Wanita</span>
+          <img src="images/velvet-berry.png" alt="ALIOR SCENT Velvet Berry 30 ml Botol Silinder Merah Muda" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-title">Velvet Berry</h3>
+          <div class="product-meta">Manis, Fruity, Floral Sensual (Wanita)</div>
+          <p class="product-desc">Paduan manis buah raspberry matang, kelopak bunga peony lembut, dan sentuhan praline hangat.</p>
+          <div class="price-row">
+            <span class="price-now">Rp 55.000</span>
+            <span class="price-old">Rp 75.000</span>
+          </div>
+          <div class="card-actions">
+            <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20memesan%20Velvet%20Berry%20(30%20ml)%20-%20Rp%2055.000." target="_blank" rel="noopener" class="btn-order-wa">Pesan Sekarang</a>
+            <button type="button" class="btn-add-cart" onclick="addToCart('Velvet Berry (30 ml)', 55000)">+ Keranjang</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. Golden Pear -->
+      <article class="product-card" data-category="Unisex">
+        <div class="product-img-wrap">
+          <span class="gender-tag">Unisex</span>
+          <img src="images/golden-pear.png" alt="ALIOR SCENT Golden Pear 30 ml Botol Pipih Kuning" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-title">Golden Pear</h3>
+          <div class="product-meta">Segar Buah Pir, Floral Lembut, Elegan (Unisex)</div>
+          <p class="product-desc">Kesegaran alami buah pir matang berpadu dengan bunga freesia putih dan patchouli bersih.</p>
+          <div class="price-row">
+            <span class="price-now">Rp 55.000</span>
+            <span class="price-old">Rp 75.000</span>
+          </div>
+          <div class="card-actions">
+            <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20memesan%20Golden%20Pear%20(30%20ml)%20-%20Rp%2055.000." target="_blank" rel="noopener" class="btn-order-wa">Pesan Sekarang</a>
+            <button type="button" class="btn-add-cart" onclick="addToCart('Golden Pear (30 ml)', 55000)">+ Keranjang</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. Sacred Oud -->
+      <article class="product-card" data-category="Unisex">
+        <div class="product-img-wrap">
+          <span class="gender-tag">Unisex</span>
+          <img src="images/sacred-oud.png" alt="ALIOR SCENT Sacred Oud 30 ml Botol Pipih Cokelat" />
+        </div>
+        <div class="product-body">
+          <h3 class="product-title">Sacred Oud</h3>
+          <div class="product-meta">Hangat, Kayu Gaharu, Mawar Timur Tengah (Unisex)</div>
+          <p class="product-desc">Kehangatan eksotis kayu gaharu (oud) pilihan berpadu dengan kelopak mawar Timur Tengah dan amber yang menenangkan.</p>
+          <div class="price-row">
+            <span class="price-now">Rp 55.000</span>
+            <span class="price-old">Rp 75.000</span>
+          </div>
+          <div class="card-actions">
+            <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20memesan%20Sacred%20Oud%20(30%20ml)%20-%20Rp%2055.000." target="_blank" rel="noopener" class="btn-order-wa">Pesan Sekarang</a>
+            <button type="button" class="btn-add-cart" onclick="addToCart('Sacred Oud (30 ml)', 55000)">+ Keranjang</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Kemasan & Discovery Set -->
+  <section id="kemasan-discovery">
+    <div class="section-header">
+      <span class="section-subtitle">Presentasi Eksklusif</span>
+      <h2 class="section-title">Detail Kemasan &amp; Discovery Set</h2>
+      <p class="section-desc">Setiap botol hadir dengan kemasan elegan untuk menjaga kualitas aroma sekaligus ideal sebagai bingkisan istimewa.</p>
+    </div>
+
+    <div class="showcase-grid">
+      <!-- Kotak Kemasan -->
+      <div class="showcase-card">
+        <div class="showcase-img">
+          <img src="images/kemasan.png" alt="Kotak Kemasan Krem Gading Bersegel Hitam-Emas ALIOR SCENT" class="cover-img" />
+        </div>
+        <div class="showcase-body">
+          <h3>Kemasan Eksklusif Krem Gading &amp; Hitam-Emas</h3>
+          <p>Setiap pembelian parfum ukuran 30 ml dilengkapi kotak kemasan bernuansa krem gading yang kokoh dengan segel pita hitam-emas berlogo ALIOR SCENT. Dirancang untuk melindungi botol secara optimal sekaligus memberikan pengalaman unboxing yang mewah.</p>
+          <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20memesan%20parfum%2030%20ml%20dengan%20kemasan%20eksklusif." target="_blank" rel="noopener" class="btn-outline-gold" style="width:100%;">Tanya Stok &amp; Paket Hadiah</a>
+        </div>
+      </div>
+
+      <!-- Discovery Set -->
+      <div class="showcase-card">
+        <div class="showcase-img" style="background:#ffffff;">
+          <img src="images/discovery-set.png" alt="Discovery Set 6 Botol Vial Hitam-Emas ALIOR SCENT" class="contain-img" />
+        </div>
+        <div class="showcase-body">
+          <h3>Discovery Set — 6 Botol Vial Hitam-Emas</h3>
+          <p>Jelajahi seluruh rangkaian karakter aroma ALIOR SCENT dalam satu set praktis berisi 6 botol vial hitam-emas: Noir Bergamot, Azura Breeze, Cobalt Wave, Velvet Berry, Golden Pear, dan Sacred Oud. Pilihan tepat sebelum menentukan varian favorit Anda.</p>
+          <div class="price-row">
+            <span class="price-now">Rp 28.000</span>
+            <span class="price-old">Rp 38.000</span>
+          </div>
+          <div class="card-actions">
+            <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20memesan%20Discovery%20Set%20(6%20Vial)%20-%20Rp%2028.000." target="_blank" rel="noopener" class="btn-order-wa">Pesan Discovery Set</a>
+            <button type="button" class="btn-add-cart" onclick="addToCart('Discovery Set (6 Vial)', 28000)">+ Keranjang</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang Kami -->
+  <section id="tentang-kami">
+    <div class="about-box">
+      <span class="section-subtitle">Filosofi Merek</span>
+      <h2 class="section-title">Tentang ALIOR SCENT</h2>
+      <p>ALIOR SCENT hadir dengan keyakinan bahwa wewangian adalah bentuk ekspresi diri yang paling personal dan berkelas. Setiap komposisi Eau de Parfum kami dirancang melalui perpaduan bahan aromatik pilihan guna menciptakan keseimbangan antara kesegaran, kehangatan, dan daya tahan yang memikat sepanjang hari.</p>
+      <p>Dengan memadukan estetika desain botol yang elegan dan karakter aroma yang modern, ALIOR SCENT berkomitmen menghadirkan pengalaman wewangian mewah yang mudah dijangkau untuk menemani setiap langkah dan momen berharga Anda.</p>
+
+      <div class="pillars">
+        <div class="pillar-item">
+          <h4>Komposisi Terukur</h4>
+          <p>Konsentrasi Eau de Parfum yang diracik seimbang agar jejak aroma terasa halus, berkarakter, dan tahan lama.</p>
+        </div>
+        <div class="pillar-item">
+          <h4>Estetika Hitam-Emas</h4>
+          <p>Identitas visual botol dan kemasan bersegel yang memancarkan kemewahan modern di setiap detail.</p>
+        </div>
+        <div class="pillar-item">
+          <h4>Ragam Karakter</h4>
+          <p>Enam pilihan aroma untuk pria, wanita, dan unisex yang menyesuaikan suasana kasual hingga acara formal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="images/logo.png" alt="ALIOR SCENT Logo" />
+      </div>
+      <div class="footer-service">
+        Layanan Pelanggan &amp; Pemesanan Resmi: <strong>0899-8825-788</strong>
+      </div>
+      <div class="footer-socials">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20memesan%20parfum." target="_blank" rel="noopener" class="social-btn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.78-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.19-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.14.48.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+          <span>WhatsApp (0899-8825-788)</span>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/aliorscent" target="_blank" rel="noopener" class="social-btn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+          <span>Instagram (@aliorscent)</span>
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://tiktok.com/@aliorscent" target="_blank" rel="noopener" class="social-btn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0 1 15.54 3h-3.09v12.4a2.592 2.592 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg>
+          <span>TikTok (@aliorscent)</span>
+        </a>
+      </div>
+      <div class="copyright">
+        &copy; 2026 ALIOR SCENT — Eau de Parfum. Seluruh hak cipta dilindungi.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" onclick="if(event.target===this) toggleCart(false)">
+    <div class="cart-drawer">
+      <div class="drawer-head">
+        <h3>Keranjang Pesanan</h3>
+        <button type="button" class="close-drawer" onclick="toggleCart(false)" aria-label="Tutup">&times;</button>
+      </div>
+      <div class="cart-items" id="cartItemsContainer">
+        <p style="color:#a1a1aa; text-align:center; margin-top:2rem;">Keranjang Anda masih kosong.</p>
+      </div>
+      <div class="drawer-foot">
+        <div class="total-line">
+          <span>Total Estimasi</span>
+          <span id="cartTotal">Rp 0</span>
+        </div>
+        <button type="button" class="btn-gold" style="width:100%;" onclick="checkoutWhatsApp()">Pesan Semua via WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Hamburger Menu
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    hamburgerBtn.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      hamburgerBtn.setAttribute('aria-expanded', isOpen);
+    });
+
+    function closeMobileMenu() {
+      mobileMenu.classList.remove('open');
+      hamburgerBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    // Filter Produk
+    function filterProducts(category, btnEl) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btnEl.classList.add('active');
+
+      document.querySelectorAll('.product-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Keranjang Belanja Multi-Item
+    let cart = [];
+
+    function formatRupiah(num) {
+      return 'Rp ' + num.toLocaleString('id-ID');
+    }
+
+    function addToCart(name, price) {
+      const existing = cart.find(item => item.name === name);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ name, price, qty: 1 });
+      }
+      renderCart();
+      toggleCart(true);
+    }
+
+    function updateQty(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      renderCart();
+    }
+
+    function renderCart() {
+      const container = document.getElementById('cartItemsContainer');
+      const totalEl = document.getElementById('cartTotal');
+      const countDesktop = document.getElementById('cartCountDesktop');
+      const countMobile = document.getElementById('cartCountMobile');
+
+      const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+      countDesktop.textContent = totalQty;
+      countMobile.textContent = totalQty;
+
+      if (cart.length === 0) {
+        container.innerHTML = '<p style="color:#a1a1aa; text-align:center; margin-top:2rem;">Keranjang Anda masih kosong.</p>';
+        totalEl.textContent = 'Rp 0';
+        return;
+      }
+
+      let totalPrice = 0;
+      container.innerHTML = cart.map((item, idx) => {
+        const sub = item.price * item.qty;
+        totalPrice += sub;
+        return `
+          <div class="cart-item">
+            <div class="cart-item-info">
+              <h4>${item.name}</h4>
+              <span>${formatRupiah(item.price)} x ${item.qty} = ${formatRupiah(sub)}</span>
+            </div>
+            <div class="qty-controls">
+              <button type="button" class="qty-btn" onclick="updateQty(${idx}, -1)">-</button>
+              <span>${item.qty}</span>
+              <button type="button" class="qty-btn" onclick="updateQty(${idx}, 1)">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      totalEl.textContent = formatRupiah(totalPrice);
+    }
+
+    function toggleCart(open) {
+      const backdrop = document.getElementById('cartBackdrop');
+      if (open) {
+        backdrop.classList.add('open');
+      } else {
+        backdrop.classList.remove('open');
+      }
+    }
+
+    function checkoutWhatsApp() {
+      if (cart.length === 0) {
+        alert('Silakan pilih minimal satu produk terlebih dahulu.');
+        return;
+      }
+      let lines = ['Halo ALIOR SCENT, saya ingin memesan produk berikut:'];
+      let total = 0;
+      cart.forEach((item, i) => {
+        const sub = item.price * item.qty;
+        total += sub;
+        lines.push(`${i + 1}. ${item.name} (${item.qty}x) - ${formatRupiah(sub)}`);
+      });
+      lines.push(`Total Estimasi: ${formatRupiah(total)}`);
+      lines.push('Mohon informasi ketersediaan stok dan ongkos kirimnya. Terima kasih.');
+
+      const url = 'https://wa.me/628998825788?text=' + encodeURIComponent(lines.join('\n'));
+      window.open(url, '_blank', 'noopener');
+    }
+  </script>
+</body>
+</html>
