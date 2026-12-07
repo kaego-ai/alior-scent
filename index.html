@@ -828,6 +828,19 @@
       object-fit: contain !important;
       display: block !important;
     }
+    /* Urutan Gambar Hero di Atas Khusus Tampilan HP */
+    @media (max-width: 768px) {
+      .hero,
+      .hero-grid,
+      .hero-container {
+        padding-top: 24px !important;
+      }
+      .hero > div:last-child,
+      .hero-grid > div:last-child,
+      .hero-container > div:last-child {
+        order: -1 !important;
+      }
+    }
 
 
   </style>
