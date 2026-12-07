@@ -950,7 +950,11 @@
       </div>
     </div>
     <div class="hero-visual">
-      <img src="images/hero-koleksi.png" alt="Koleksi Lengkap ALIOR SCENT Eau de Parfum" />
+                 <video id="heroVideo" autoplay muted playsinline controls poster="images/hero-koleksi.png" style="width: 100%; display: block; border-radius: inherit;">
+        <source src="images/promo-alior.mp4" type="video/mp4">
+        Browser Anda tidak mendukung pemutaran video.
+      </video>
+
     </div>
   </div>
 
@@ -1397,6 +1401,20 @@
       const url = 'https://wa.me/628998825788?text=' + encodeURIComponent(lines.join('\n'));
       window.open(url, '_blank', 'noopener');
     }
+        // Otomatis menjeda video saat pengunjung scroll ke bawah
+    const heroVideo = document.getElementById('heroVideo');
+    if (heroVideo) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) {
+            heroVideo.pause();
+          }
+        });
+      }, { threshold: 0.25 });
+
+      observer.observe(heroVideo);
+    }
+
   </script>
 </body>
 </html>
