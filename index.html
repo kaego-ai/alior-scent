@@ -800,6 +800,23 @@
         height: 40px;
       }
     }
+        /* Perbaikan Gambar Utuh di HP & Hapus Bingkai Putih */
+    .showcase-grid > div > div:first-child,
+    .product-grid > div > div:first-child {
+      background-color: transparent !important;
+      padding: 0 !important;
+      height: auto !important;
+      min-height: 0 !important;
+    }
+    .showcase-grid img,
+    .product-grid img {
+      width: 100% !important;
+      height: auto !important;
+      max-height: none !important;
+      object-fit: contain !important;
+      display: block !important;
+    }
+
   </style>
 </head>
 <body>
