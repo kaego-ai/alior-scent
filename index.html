@@ -842,6 +842,55 @@
       }
     }
 
+    /* Paket Bundling */
+    .bundling-section {
+      padding: 80px 5%;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+    .bundling-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .bundling-card {
+      background: #141416;
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 16px;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .bundling-card:hover {
+      transform: translateY(-5px);
+      border-color: #d4af37;
+      box-shadow: 0 12px 28px rgba(212, 175, 55, 0.15);
+    }
+    .bundling-card.featured {
+      background: linear-gradient(160deg, #1c1810 0%, #141416 100%);
+      border: 1.5px solid #d4af37;
+    }
+    .bundling-badge {
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.14);
+      color: #e5c665;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      margin-bottom: 14px;
+    }
+    .bundling-badge.gold {
+      background: #d4af37;
+      color: #0b0b0c;
+    }
+    .bundling-card .product-desc {
+      flex-grow: 1;
+    }
 
   </style>
 </head>
@@ -1044,6 +1093,64 @@
             <a href="https://wa.me/628998825788?text=Halo%20ALIOR%20SCENT%2C%20saya%20ingin%20memesan%20Sacred%20Oud%20(30%20ml)%20-%20Rp%2055.000." target="_blank" rel="noopener" class="btn-order-wa">Pesan Sekarang</a>
             <button type="button" class="btn-add-cart" onclick="addToCart('Sacred Oud (30 ml)', 55000)">+ Keranjang</button>
           </div>
+        </div>
+      </article>
+    </div>
+  </section>
+  <!-- Penawaran Bundling & Paket Hemat -->
+  <section id="bundling" class="bundling-section">
+    <div class="section-header">
+      <span class="section-subtitle">Penawaran Eksklusif</span>
+      <h2 class="section-title">Paket Bundling &amp; Koleksi Hemat</h2>
+      <p class="section-desc">Kombinasi aroma favorit ALIOR SCENT dalam paket lebih hemat dengan kemasan eksklusif bersegel.</p>
+    </div>
+
+    <div class="bundling-grid">
+      <!-- Paket 1: Duet -->
+      <article class="bundling-card">
+        <span class="bundling-badge">Favorit Pasangan</span>
+        <h3 class="product-title">Paket Duet (2 × 30 ml)</h3>
+        <div class="product-meta">Bebas Pilih 2 Varian • Siang &amp; Malam</div>
+        <p class="product-desc">Bebas pilih 2 botol ukuran 30 ml semua varian, lengkap dengan kotak kemasan krem gading dan segel pita hitam-emas.</p>
+        <div class="price-row">
+          <span class="price-now">Rp 100.000</span>
+          <span class="price-old">Rp 120.000</span>
+        </div>
+        <div class="card-actions">
+          <a href="https://wa.me" target="_blank" rel="noopener" class="btn-order-wa">Pesan Sekarang</a>
+          <button type="button" class="btn-add-cart" onclick="addToCart('Paket Duet (2 x 30 ml)', 100000)">+ Keranjang</button>
+        </div>
+      </article>
+
+      <!-- Paket 2: Signature Trio (Unggulan) -->
+      <article class="bundling-card featured">
+        <span class="bundling-badge gold">Paling Laris</span>
+        <h3 class="product-title">Signature Trio (3 × 30 ml)</h3>
+        <div class="product-meta">Bebas Pilih 3 Varian • Ideal untuk Hadiah</div>
+        <p class="product-desc">Bebas pilih 3 botol ukuran 30 ml (Pria, Wanita, atau Unisex) dengan kemasan bersegel emas dan kartu ucapan eksklusif.</p>
+        <div class="price-row">
+          <span class="price-now">Rp 145.000</span>
+          <span class="price-old">Rp 175.000</span>
+        </div>
+        <div class="card-actions">
+          <a href="https://wa.me" target="_blank" rel="noopener" class="btn-order-wa">Pesan Sekarang</a>
+          <button type="button" class="btn-add-cart" onclick="addToCart('Signature Trio (3 x 30 ml)', 145000)">+ Keranjang</button>
+        </div>
+      </article>
+
+      <!-- Paket 3: Full Wardrobe -->
+      <article class="bundling-card">
+        <span class="bundling-badge">Koleksi Lengkap</span>
+        <h3 class="product-title">Full Wardrobe (6 × 30 ml)</h3>
+        <div class="product-meta">Seluruh 6 Karakter Aroma Eksklusif</div>
+        <p class="product-desc">Dapatkan keenam varian lengkap: Noir Bergamot, Azura Breeze, Cobalt Wave, Velvet Berry, Golden Pear, dan Sacred Oud.</p>
+        <div class="price-row">
+          <span class="price-now">Rp 285.000</span>
+          <span class="price-old">Rp 340.000</span>
+        </div>
+        <div class="card-actions">
+          <a href="https://wa.me" target="_blank" rel="noopener" class="btn-order-wa">Pesan Sekarang</a>
+          <button type="button" class="btn-add-cart" onclick="addToCart('Full Wardrobe (6 x 30 ml)', 285000)">+ Keranjang</button>
         </div>
       </article>
     </div>
