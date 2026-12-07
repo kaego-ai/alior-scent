@@ -800,15 +800,27 @@
         height: 40px;
       }
     }
-        /* Perbaikan Gambar Utuh di HP & Hapus Bingkai Putih */
+            /* Perbaikan Gambar Utuh di HP, Sejajar di PC & Hapus Bingkai Putih */
     .showcase-grid > div > div:first-child,
     .product-grid > div > div:first-child {
-      background-color: transparent !important;
+      background-color: #0e0e10 !important;
       padding: 0 !important;
       height: auto !important;
       min-height: 0 !important;
     }
-    .showcase-grid img,
+    .showcase-grid > div > div:first-child {
+      aspect-ratio: 4 / 3;
+      display: flex !important;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .showcase-grid img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: contain !important;
+      display: block !important;
+    }
     .product-grid img {
       width: 100% !important;
       height: auto !important;
@@ -816,6 +828,7 @@
       object-fit: contain !important;
       display: block !important;
     }
+
 
   </style>
 </head>
